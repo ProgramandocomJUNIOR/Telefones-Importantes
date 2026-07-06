@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg, #7B2CBF 0%, #C71585 25%, #FF6B35 75%, #FF8C42 100%);
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.geral {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    border: 3px solid #000;
+}
+
+h1 {
+    color: #000;
+    margin-bottom: 30px;
+    font-size: 28px;
+    text-transform: uppercase;
+    border-bottom: 3px solid #000;
+    padding-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #7B2CBF;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+select option {
+    background-color: #fff;
+    color: #000;
+    font-weight: normal;
+}
+
+select:hover,
+select:focus {
+    background: linear-gradient(135deg, #7B2CBF, #FF6B35);
+    color: rgb(255, 255, 255);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #7B2CBF, #FF6B35);
+    color: white;
+    border: 2px solid #000;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(135deg, #C71585, #FF8C42);
+}
+
+button:active {
+    transform: translateY(-1px);
+}
+
+/* Estilos para o resultado do telefone (se houver) */
+#resultado,
+.resultado {
+    margin-top: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(123, 44, 191, 0.1), rgba(255, 107, 53, 0.1));
+    border: 2px solid #000;
+    border-radius: 8px;
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+    display: none;
+}
+
+#resultado.show,
+.resultado.show {
+    display: block;
+}
